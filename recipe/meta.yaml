@@ -1,12 +1,12 @@
-{% set version = "1.0.1" %}
+{% set version = "1.2.0" %}
 
 package:
   name: pyopenms-viz
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/p/pyopenms-viz/pyopenms_viz-{{ version }}.tar.gz
-  sha256: 890920247644bd2b6b7e46ebe4c7a4437b77f3eced686c0dcae1cb76ac7d8708
+  url: https://files.pythonhosted.org/packages/source/p/pyopenms-viz/pyopenms_viz-{{ version }}.tar.gz
+  sha256: 8b6cc85b92973d9786a43bbdbc2b7134be259ab994d4083ada37eee6b61850a2
 
 build:
   noarch: python
